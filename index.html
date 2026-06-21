@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>QuizMaster Pro</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="background">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <div class="container">
+
+        <div class="top-bar">
+
+            <h1>
+                QuizMaster Pro
+            </h1>
+
+            <button id="themeBtn">
+                ☾
+            </button>
+
+        </div>
+
+        <!-- Welcome Screen -->
+
+        <div id="startScreen"
+            class="card">
+
+            <h2>
+                Ultimate Quiz Challenge
+            </h2>
+
+            <p>
+                Test your knowledge with
+                interactive questions including
+                multiple choice, multi-select
+                and fill in the blanks.
+            </p>
+
+            <button id="startBtn"
+                class="btn">
+                Start Quiz
+            </button>
+
+        </div>
+
+        <!-- Quiz Screen -->
+
+        <div id="quizScreen"
+            class="card hidden">
+
+            <div class="quiz-header">
+
+                <span id="questionCounter">
+                    Question 1 / 10
+                </span>
+
+                <span id="timer">
+                    15s
+                </span>
+
+            </div>
+
+            <div class="progress-container">
+
+                <div id="progressBar">
+
+                </div>
+
+            </div>
+
+            <h2 id="question">
+                Question
+            </h2>
+
+            <div id="answerArea">
+
+            </div>
+
+            <div id="feedback">
+
+            </div>
+
+            <button id="nextBtn"
+                class="btn">
+                Next Question
+            </button>
+
+        </div>
+
+        <!-- Result Screen -->
+
+        <div id="resultScreen"
+            class="card hidden">
+
+            <h2>
+                Quiz Completed 🎉
+            </h2>
+
+            <div class="result-box">
+
+                <p>
+                    Score:
+                    <span id="score">
+                        0
+                    </span>
+                </p>
+
+                <p>
+                    Correct:
+                    <span id="correct">
+                        0
+                    </span>
+                </p>
+
+                <p>
+                    Wrong:
+                    <span id="wrong">
+                        0
+                    </span>
+                </p>
+
+                <p>
+                    Accuracy:
+                    <span id="accuracy">
+                        0%
+                    </span>
+                </p>
+
+                <p>
+                    High Score:
+                    <span id="highScore">
+                        0
+                    </span>
+                </p>
+
+            </div>
+
+            <button id="restartBtn"
+                class="btn">
+                Play Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
